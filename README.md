@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/pav746/DSA_Class/tree/master/0033-search-in-rotated-sorted-array) |
 | [0039-combination-sum](https://github.com/pav746/DSA_Class/tree/master/0039-combination-sum) |
 | [0200-number-of-islands](https://github.com/pav746/DSA_Class/tree/master/0200-number-of-islands) |
+| [1480-running-sum-of-1d-array](https://github.com/pav746/DSA_Class/tree/master/1480-running-sum-of-1d-array) |
 ## Binary Search
 |  |
 | ------- |
@@ -102,4 +103,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/pav746/DSA_Class/tree/master/0207-course-schedule) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/pav746/DSA_Class/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
