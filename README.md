@@ -7,11 +7,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/pav746/DSA_Class/tree/master/0033-search-in-rotated-sorted-array) |
 | [0039-combination-sum](https://github.com/pav746/DSA_Class/tree/master/0039-combination-sum) |
 | [0200-number-of-islands](https://github.com/pav746/DSA_Class/tree/master/0200-number-of-islands) |
+| [0704-binary-search](https://github.com/pav746/DSA_Class/tree/master/0704-binary-search) |
 | [1480-running-sum-of-1d-array](https://github.com/pav746/DSA_Class/tree/master/1480-running-sum-of-1d-array) |
 ## Binary Search
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/pav746/DSA_Class/tree/master/0033-search-in-rotated-sorted-array) |
+| [0704-binary-search](https://github.com/pav746/DSA_Class/tree/master/0704-binary-search) |
 ## Backtracking
 |  |
 | ------- |
